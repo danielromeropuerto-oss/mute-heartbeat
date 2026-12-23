@@ -1,0 +1,4 @@
+__pycache__/
+*.npy
+*.wav
+GUIA.md
